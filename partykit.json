@@ -1,0 +1,1 @@
+{ "$schema": "https://www.partykit.io/schema.json", "name": "campaign-trail-relay", "main": "party.js", "compatibilityDate": "2024-09-01" }

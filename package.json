@@ -1,0 +1,19 @@
+{
+  "name": "campaign-trail-relay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node node-server.js",
+    "dev": "partykit dev",
+    "deploy": "partykit deploy"
+  },
+  "dependencies": {
+    "ws": "^8.23.3"
+  },
+  "devDependencies": {
+    "partykit": "^0.0.111"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
