@@ -1,0 +1,10 @@
+wrangler.jsonc
+.assetsignore
+README.md
+.git
+node_modules
+node_modules
+package.json
+package-lock.json
+bun.lock
+bun.lockb
