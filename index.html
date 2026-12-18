@@ -1264,7 +1264,7 @@ function finish0(r,law,stance,note){var au=V.auto,b=r.b,dn=V.done,sp=V.sp,s2=sta
 /* ---------- terms, elections calendar, campaign season ---------- */
 var TLG={AL:"4c8",AK:"4c8",AZ:"4c8",AR:"4l8",CA:"4l8",CO:"4c8",CT:"4n",DE:"4l8",FL:"4c8",GA:"4c8",HI:"4c8",ID:"4n",IL:"4n",IN:"4c8",IA:"4n",KS:"4c8",KY:"4c8",LA:"4c8",ME:"4c8",MD:"4c8",MA:"4n",MI:"4l8",MN:"4n",MS:"4l8",MO:"4l8",MT:"4c8",NE:"4c8",NV:"4l8",NH:"2n",NJ:"4c8",NM:"4c8",NY:"4n",NC:"4c8",ND:"4l8",OH:"4c8",OK:"4l8",OR:"4c8",PA:"4c8",RI:"4c8",SC:"4c8",SD:"4c8",TN:"4c8",TX:"4n",UT:"4n",VT:"2n",VA:"4c4",WA:"4n",WV:"4c8",WI:"4n",WY:"4c8"},
 TLL={AL:"4n",LA:"4c12",MD:"4n",MS:"4n",ND:"4l8",NE:"4c8",AR:"2l16",AZ:"2c8",CA:"2l12",CO:"2c8",FL:"2c8",ME:"2c8",MI:"2l12",MO:"2l8",MT:"2c8",NV:"2l12",OH:"2c8",OK:"2l12",SD:"2c8"};
-var GV="v202";
+var GV="v213";
 function billLead(){if(!MP.on||MP.solo)return true;try{var hv=voteHumans();if(!hv.length)return true;var me=myPeerId();return hv.every(function(p){return String(me)<String(p.id)})}catch(e){return true}}
 function billChance(){var w=WF(lvl()===2?9:3),last=S.lvt==null?S.turn-1:S.lvt,dr=Math.max(0,S.turn-last),p=Math.min(.8,1/w);if(dr>w)p+=.15*(dr-w);return Math.min(.97,p)}
 function PACE(){return 52/YWK()}function WF(n,m){return Math.max(m||1,Math.round(n/PACE()))}function YWN(n){return n>=52?"Long game":n>=26?"Medium game":"Short game"}
